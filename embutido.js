@@ -1,0 +1,1 @@
+window.EMBUTIDO={"v":7,"nome":"0.7","nativo":999,"url":"./","chave":"MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEyl2UzQJ0WMxU9LAmzsNt3xfRt1GldCi0qpoQtF1HT5LVOSfpE8iD/77nAsqnCiKpqYwoxZImUaEf5Xfyr8y4Tw==","ativa":"MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEPQx5lwO368qs7Q0ZEQ1lGWlJNsY6sc8BGAXZB/8sylYOJtSeCyUjLrIBa/PcEJKb9zYEEGKBRjftrld/8kin9A=="};

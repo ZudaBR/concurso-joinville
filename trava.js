@@ -46,7 +46,7 @@ function pede(codigo){return new Promise(ok=>{
   d.id='trava';d.innerHTML=`<img src="trava.webp" alt=""><h1>Aplicativo bloqueado</h1><p>Envie o código abaixo para o Matheus. Ele manda a chave que libera este aparelho.</p>
   <div class="c"><span>Código deste aparelho</span><b id="tcod">${mostra(codigo)}</b><button id="tenv">Enviar código</button></div>
   <label for="tch">Chave de ativação</label><textarea id="tch" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cole aqui a chave"></textarea><button class="f" id="tok">Liberar</button><p id="tmsg" role="alert"></p>
-  <small>Uso particular, com distribuição gratuita e restrita. Não é um aplicativo oficial da Prefeitura nem da Guarda Municipal de Joinville.</small>`;
+  <small>Uso particular, com distribuição restrita. Não é um aplicativo oficial da Prefeitura nem da Guarda Municipal de Joinville.</small>`;
   document.head.append(e);document.body.append(d);const q=i=>d.querySelector(i),diz=t=>q('#tmsg').textContent=t;
   if(localStorage.getItem(BLOQ))diz('O acesso deste aparelho foi bloqueado. Fale com o Matheus.');
   q('#tenv').onclick=async()=>{const t='Meu código do Concurso Joinville 2027: '+mostra(codigo);
